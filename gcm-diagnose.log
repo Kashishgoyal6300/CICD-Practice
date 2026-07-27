@@ -1,0 +1,208 @@
+﻿Diagnose log at 2026-07-27T19:14:44Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\gargl
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=LOVISH
+MSYSTEM=MINGW64
+MAVEN_HOME=C:\Program Files\apache-maven-3.9.12
+OneDrive=C:\Users\gargl\OneDrive
+PATH=C:/Users/gargl/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.1.v20241024-1700/jre/bin/server;C:/Users/gargl/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_23.0.1.v20241024-1700/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\RSA SecurID Token Common;C:\Program Files\RSA SecurID Token Common;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk1.8.0_202\bin;C:\ngrok;C:\Program Files\TortoiseSVN\bin;C:\Program Files\PuTTY\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Users\gargl\AppData\Roaming\npm;C:\Program Files\Git\cmd;C:\Program Files\apache-maven-3.9.12\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\gargl\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Program Files\nodejs\;C:\Program Files\Go\bin;C:\Users\gargl\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\gargl\AppData\Local\Programs\Python\Python311\;C:\Users\gargl\.config\herd-lite\bin;C:\Users\gargl\scoop\shims;C:\Program Files\RSA SecurID Token Common\;C:\Users\gargl\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\gargl\AppData\Local\Microsoft\WindowsApps;C:\Users\gargl\AppData\Local\Programs\Ollama;C:\Users\gargl\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Users\gargl\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\gargl\AppData\Roaming\Composer\vendor\bin;C:\Users\gargl\AppData\Roaming\npm;C:\Users\gargl\go\bin;C:\WINDOWS\system32;c:\Users\gargl\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts
+ECLIPSE_WORKSPACE=C:\Personal\Practice Docker\workspace\ws-3
+RegionCode=APJ
+EFC_1520_2946480783=1
+TMP=C:\Tmp
+PROCESSOR_REVISION=9a04
+USERDOMAIN_ROAMINGPROFILE=LOVISH
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+EFC_1520_2283032206=1
+USERNAME=gargl
+VSCODE_JDWP_ADAPTER_ENDPOINTS=c:\Users\gargl\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\.noConfigDebugAdapterEndpoints\endpoint-77f93fdd47953d82.txt
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+TEMP=C:\Temp
+LOCALAPPDATA=C:\Users\gargl\AppData\Local
+PUBLIC=C:\Users\Public
+EFC_1520_344590478=1
+EFC_1520_2775293581=1
+GOPATH=C:\Users\gargl\go
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+ProgramW6432=C:\Program Files
+JAVA_HOME=C:\Program Files\Java\jdk-17
+USERDOMAIN=LOVISH
+ProgramFiles(x86)=C:\Program Files (x86)
+platformcode=KV
+ECLIPSE_HOME=C:\Users\gargl\eclipse\jee-2024-09\eclipse
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\gargl\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\RSA SecurID Token Common;C:\Program Files\RSA SecurID Token Common;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk1.8.0_202\bin;C:\ngrok;C:\Program Files\TortoiseSVN\bin;C:\Program Files\PuTTY\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Users\gargl\AppData\Roaming\npm;C:\Program Files\Git\cmd;C:\Program Files\apache-maven-3.9.12\bin;C:\Program Files\Docker\Docker\resources\bin;%NVM_HOME%;%NVM_SYMLINK%;C:\Program Files\nodejs\;C:\Program Files\Go\bin;C:\Users\gargl\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\gargl\AppData\Local\Programs\Python\Python311\;C:\Users\gargl\.config\herd-lite\bin;C:\Users\gargl\scoop\shims;C:\Program Files\RSA SecurID Token Common\;C:\Users\gargl\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\gargl\AppData\Local\Microsoft\WindowsApps;C:\Users\gargl\AppData\Local\Programs\Ollama;C:\Users\gargl\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Users\gargl\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\gargl\AppData\Roaming\Composer\vendor\bin;C:\Users\gargl\go\bin
+TERM_PROGRAM=vscode
+PROCESSOR_LEVEL=6
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+TMPDIR=C:\Tmp
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+PROMPT=$P$G
+TERM_PROGRAM_VERSION=1.130.0
+GIT_ASKPASS=c:\Users\gargl\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass.sh
+EFC_1520_3789132940=1
+PSModulePath=C:\Users\gargl\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+VSCODE_JAVA_EXEC=C:\Program Files\Java\jdk-17\bin\java
+NUMBER_OF_PROCESSORS=12
+FPS_BROWSER_USER_PROFILE_STRING=Default
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+__PSLockDownPolicy=0
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-fbd70b3f1e-sock
+IGCCSVC_DB=AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAALg1C9yUOEEiPg50qH91mlgQAAAACAAAAAAAQZgAAAAEAACAAAAA/ug4ivtyQz1xH0hvySMafN93rSSeDzUQM42ZHDXqp+wAAAAAOgAAAAAIAACAAAACBmhr5LLh5Ym5pEjnG+IGimvM8ykPAd5mMwussSkc+6GAAAABu9rR9lF35I4CqI4C5D8ZlUFg9bJS+NMvFDSOrBvjtwhNHhdsg+fS9b1bqwEYVd7FXGHNXvI7fsuQqIeLw35NhU3YggI/nZy5akReL8yNJSHWUpDAfLZbmtfuJlc1w0VlAAAAAVWXatDvwk/60ZXuS0AVmFm5rz+iMKBquRNwTkTGnbGr0/d6TkKcKn7tfssv05/zAuBI42qsu1CW2KFMndRsTog==
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\gargl\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass-main.js
+PLINK_PROTOCOL=ssh
+ProgramData=C:\ProgramData
+GIT_CURL_VERBOSE=1
+EFC_1520_1262719628=1
+ProgramFiles=C:\Program Files (x86)
+GIT_TRACE2_PARENT_SID=459bba23-d1e0-4e51-be8f-a7e2ee80e21c
+CLAUDE_CODE_SSE_PORT=44578
+EFC_1520_1592913036=1
+GIT_TRACE=1
+OnlineServices=Online Services
+SystemRoot=C:\WINDOWS
+NVM_SYMLINK=C:\nvm4w\nodejs
+NVM_HOME=C:\Users\gargl\AppData\Local\nvm
+HOME=C:\Users\gargl
+VSCODE_GIT_ASKPASS_NODE=C:\Users\gargl\AppData\Local\Programs\Microsoft VS Code\Code.exe
+CommonProgramW6432=C:\Program Files\Common Files
+ZES_ENABLE_SYSMAN=1
+LOGONSERVER=\\LOVISH
+USERPROFILE=C:\Users\gargl
+IntelliJ IDEA Community Edition=C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.2.3\bin;
+COLORTERM=truecolor
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+EFC_1520_4126798990=1
+APPDATA=C:\Users\gargl\AppData\Roaming
+HOMEDRIVE=C:
+SESSIONNAME=Console
+VSCODE_INJECTION=1
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_16908_RLPOHJLGEPGZESTQ
+PROCESSOR_ARCHITEW6432=AMD64
+FPS_BROWSER_APP_PROFILE_STRING=Internet Explorer
+PROCESSOR_ARCHITECTURE=x86
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+TERM=xterm
+SystemDrive=C:
+windir=C:\WINDOWS
+LANG=en_US.UTF-8
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Tmp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Tmp\aa2d4e82907f4099d3e64c69'... OK
+Reading from temporary file 'C:\Tmp\aa2d4e82907f4099d3e64c69'... OK
+Deleting temporary file 'C:\Tmp\aa2d4e82907f4099d3e64c69'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\gargl
+UserDataDirectoryPath: C:\Users\gargl\.gcm
+GetCurrentDirectory(): C:\Personal\Practice Docker\workspace\ws-3\CICD-Practice
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:49401/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.52.0.windows.1'
+Locating current repository...Git repository at 'C:/Personal/Practice Docker/workspace/ws-3/CICD-Practice/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/gargl/.gitconfig	credential.https://git-codecommit.ap-south-1.amazonaws.com.provider=generic
+file:C:/Users/gargl/.gitconfig	credential.https://git-codecommit.us-east-1.amazonaws.com.provider=generic
+file:C:/Users/gargl/.gitconfig	user.email=garglovish631@gmial.com
+file:C:/Users/gargl/.gitconfig	user.name=lovish53
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/Kashishgoyal6300/CICD-Practice.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+file:.git/config	branch.main.remote=origin
+file:.git/config	branch.main.merge=refs/heads/main
+file:.git/config	branch.main.vscode-merge-base=origin/main
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\gargl\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\gargl\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
