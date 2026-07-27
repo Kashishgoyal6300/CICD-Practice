@@ -11,4 +11,9 @@ public class TestingController {
 	public String hello() {
 		return "han v lasha suttabaaz";
 	}
+	
+	@GetMapping("goyal")
+	public String games() {
+		return "gaming aa oyy";
+	}
 }
