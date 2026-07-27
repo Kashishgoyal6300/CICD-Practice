@@ -12,7 +12,7 @@ public class TestingController {
 		return "han v lasha suttabaaz";
 	}
 	
-	@GetMapping("goyal")
+	@GetMapping("/goyal")
 	public String games() {
 		return "gaming aa oyy";
 	}
